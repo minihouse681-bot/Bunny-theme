@@ -1,0 +1,29 @@
+/* Bunny Discord Image Theme */
+:root {
+  --bg-img: url("https://i.imgur.com/0k0j1H6.jpeg");
+  --overlay-dark: 0.55;
+  --blur-strength: 6px;
+}
+
+/* Main background */
+body,
+.app-2CXKsg {
+  background:
+    linear-gradient(
+      rgba(0,0,0,var(--overlay-dark)),
+      rgba(0,0,0,var(--overlay-dark))
+    ),
+    var(--bg-img) !important;
+  background-size: cover !important;
+  background-position: center !important;
+  background-attachment: fixed !important;
+}
+
+/* Panels & chat transparency */
+.layer-86YKbF,
+.container-1NXEtd,
+.chat-2ZfjoI,
+.scrollerInner-2PPAp2 {
+  background: rgba(15,20,25,0.55) !important;
+  backdrop-filter: blur(var(--blur-strength));
+}
